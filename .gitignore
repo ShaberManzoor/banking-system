@@ -1,0 +1,109 @@
+# Banking System | Spring Boot, Maven, Docker Compose
+# Place this file at the repository root. Rules apply to nested services.
+
+# Maven / Java build output
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+out/
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar.tmp
+!**/.mvn/wrapper/maven-wrapper.jar
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Eclipse / Spring Tool Suite
+.classpath
+.project
+.settings/
+.factorypath
+.apt_generated/
+.apt_generated_tests/
+.springBeans
+.sts4-cache/
+
+# VS Code / editor files
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS-generated files
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Local environment variables; keep safe templates
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+!.env.*.example
+!.env.*.sample
+!.env.*.template
+
+# Local-only Spring Boot configuration (commit shared config with placeholders)
+application-local.properties
+application-local.yml
+application-local.yaml
+application-secrets.properties
+application-secrets.yml
+application-secrets.yaml
+
+# Private keys, keystores and local credentials
+*.key
+*.pem
+*.p12
+*.pfx
+*.jks
+*.keystore
+credentials.json
+service-account*.json
+secrets/
+
+# Docker Compose developer-specific overrides
+compose.override.yml
+compose.override.yaml
+docker-compose.override.yml
+docker-compose.override.yaml
+
+# Local runtime / bind-mounted data (use these names for local data only)
+/.local/
+/docker-data/
+/volumes/
+/runtime/
+*.pid
+*.hprof
+hs_err_pid*.log
+replay_pid*.log
+*.log
+logs/
+*.log.*
+
+# Local database files / backups (do not ignore SQL migrations)
+*.db
+*.sqlite
+*.sqlite3
+*.dump
+*.sql.gz
+*.rdb
+appendonly.aof
+
+# Generated test / coverage reports
+coverage/
+.jacoco/
+*.exec
+
+# Spring Initializr default generated help (keep custom documentation separately)
+HELP.md

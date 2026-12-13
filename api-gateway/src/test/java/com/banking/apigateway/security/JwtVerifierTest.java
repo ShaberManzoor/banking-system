@@ -19,7 +19,7 @@ import io.jsonwebtoken.security.WeakKeyException;
 
 class JwtVerifierTest {
 
-    private static final String SECRET = "0123456789abcdef0123456789abcdef0123456789abcdef";
+    private static final String SECRET = "s".repeat(48);
     private static final String ISSUER = "banking-system";
 
     private final JwtVerifier verifier = new JwtVerifier(SECRET, ISSUER);
@@ -51,7 +51,7 @@ class JwtVerifierTest {
 
     @Test
     void rejectsWrongSignature() {
-        String t = token("ffffffffffffffffffffffffffffffffffffffffffffffff", ISSUER, "alice", inOneHour(), List.of());
+        String t = token("w".repeat(48), ISSUER, "alice", inOneHour(), List.of());
         assertTrue(verifier.verify(t).isEmpty());
     }
 
